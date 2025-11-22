@@ -1,0 +1,49 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Full page background */
+body {
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Heading */
+h1 {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+/* Box styling */
+.box {
+  background: #1a1a1a;
+  width: 350px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+/* Profile image */
+.box img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #444;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.box p {
+  font-size: 18px;
+  color: #cccccc;
+  margin-top: 10px;
+}
